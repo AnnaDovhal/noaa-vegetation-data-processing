@@ -37,7 +37,7 @@ The analysis answers the following questions:
 - **Python**: data download and processing
 - **pandas**: cleaning, transformation and aggregation
 - **Matplotlib**: charts
-- **Spyre**: web app
+- **Spyre** (`dataspyre` package): web app
 - **Jupyter Notebook**: step-by-step analysis
 
 ## Project Workflow
@@ -72,7 +72,7 @@ The app lets the user choose an index, region, week range and year. It shows a l
 ## How to Run
 
 ```bash
-pip install -r requirements.txt
+pip install pandas matplotlib dataspyre notebook
 
 python vhi_processing.py              # analyze the saved dataset
 python vhi_processing.py --download   # download fresh data from NOAA first
@@ -85,8 +85,9 @@ python app.py                         # web app at http://127.0.0.1:9093
 - `vhi_analysis.ipynb`: original step-by-step notebook with outputs
 - `app.py`: web app
 - `data/vhi_ukraine.csv`: cleaned dataset
-- `results/`: regions affected by drought in each year, and minimum and maximum VHI by region for 2007
 - `screenshots/`: charts and the web app
+
+`vhi_processing.py` also saves summary tables in CSV to a local `results/` folder.
 
 Comments in the code, the notebook and the app interface are in Ukrainian.
 
